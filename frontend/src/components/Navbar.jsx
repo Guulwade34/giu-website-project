@@ -42,7 +42,7 @@ export default function Navbar({ dark, setDark, settings }) {
 
   const logo =
     settings?.logo
-      ? `http://localhost/giu-api/uploads/settings/${settings.logo}`
+      ? `https://giuwebsite.infinityfreeapp.com/giu-api/uploads/settings/${settings.logo}`
       : defaultLogo;
 
   const siteName =

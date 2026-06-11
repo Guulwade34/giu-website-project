@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import AdminLayout from "../layout/AdminLayout";
 
-const API_URL = "http://localhost/giu-api";
+const API_URL = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 export default function CareerApplications() {
   const [applications, setApplications] = useState([]);

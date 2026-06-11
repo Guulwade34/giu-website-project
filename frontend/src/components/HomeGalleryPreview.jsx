@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Image as ImageIcon } from "lucide-react";
 import { motion } from "framer-motion";
 
-const API = "http://localhost/giu-api";
+const API = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 export default function HomeGalleryPreview() {
   const [items, setItems] = useState([]);

@@ -12,7 +12,7 @@ import { useLanguage } from "../context/LanguageContext";
 import api from "../services/api";
 import heroBg from "../assets/giu1.png";
 
-const API_URL = "http://localhost/giu-api";
+const API_URL = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 function normalize(text = "") {
   return String(text)

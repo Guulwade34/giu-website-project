@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
-const API_URL = "http://localhost/giu-api";
+const API_URL = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 const categories = [
   "All",

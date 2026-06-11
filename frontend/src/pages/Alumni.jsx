@@ -11,7 +11,7 @@ import {
   X,
 } from "lucide-react";
 
-const API = "http://localhost/giu-api";
+const API = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 export default function Alumni() {
   const [alumni, setAlumni] = useState([]);

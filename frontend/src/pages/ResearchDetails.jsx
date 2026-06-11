@@ -21,7 +21,7 @@ import {
 } from "lucide-react";
 import { motion } from "framer-motion";
 
-const BASE_URL = "http://localhost/giu-api";
+const BASE_URL = "https://giuwebsite.infinityfreeapp.com/giu-api";
 const DETAILS_URL = `${BASE_URL}/research/get-one.php`;
 
 export default function ResearchDetails() {

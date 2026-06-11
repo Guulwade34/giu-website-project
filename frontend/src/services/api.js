@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost/giu-api",
+  baseURL: "https://giuwebsite.infinityfreeapp.com/giu-api",
   withCredentials: true,
 });
 

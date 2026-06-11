@@ -12,7 +12,7 @@ import {
   UploadCloud,
 } from "lucide-react";
 
-const API_URL = "http://localhost/giu-api";
+const API_URL = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 const emptyApplication = {
   full_name: "",

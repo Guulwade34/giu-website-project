@@ -28,7 +28,7 @@ import HomeFacultiesDynamic from "../components/HomeFacultiesDynamic";
 import HomeVideoIntro from "../components/HomeVideoIntro";
 import HomeStaffShowcase from "../components/HomeStaffShowcase";
 
-const API = "http://localhost/giu-api";
+const API = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 export default function Home() {
   const { t } = useLanguage();

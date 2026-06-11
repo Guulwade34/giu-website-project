@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import { motion } from "framer-motion";
 
-const API = "http://localhost/giu-api";
+const API = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 export default function NewsDetail() {
   const { id } = useParams();

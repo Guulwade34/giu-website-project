@@ -11,7 +11,7 @@ import {
 import { useNavigate } from "react-router-dom";
 
 
-const API = "http://localhost/giu-api";
+const API = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 export default function Gallery() {
   const [gallery, setGallery] = useState([]);

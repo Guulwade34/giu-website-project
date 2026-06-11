@@ -18,7 +18,7 @@ import {
 import api from "../../services/api";
 import AdminLayout from "../layout/AdminLayout";
 
-const API_URL = "http://localhost/giu-api";
+const API_URL = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 const emptyForm = {
   title: "",
@@ -47,7 +47,7 @@ export default function AdminResearch() {
 
  const loadResearch = async () => {
   try {
-    const res = await fetch("http://localhost/giu-api/research/list.php");
+    const res = await fetch("https://giuwebsite.infinityfreeapp.com/giu-api/research/list.php");
     const data = await res.json();
 
     if (data.success) {

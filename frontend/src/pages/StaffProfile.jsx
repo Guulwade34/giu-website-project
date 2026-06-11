@@ -14,7 +14,7 @@ import {
 import { useEffect, useState } from "react";
 import BookingForm from "../components/BookingForm";
 
-const API = "http://localhost/giu-api";
+const API = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 function imageUrl(image) {
   return image

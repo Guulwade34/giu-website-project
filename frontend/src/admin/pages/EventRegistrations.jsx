@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import AdminLayout from "../layout/AdminLayout";
 
-const API = "http://localhost/giu-api";
+const API = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 export default function EventRegistrations() {
   const [registrations, setRegistrations] = useState([]);

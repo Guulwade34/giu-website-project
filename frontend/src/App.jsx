@@ -58,7 +58,7 @@ import CareerApplications from "./admin/pages/CareerApplications";
 import QualityAssurance from "./pages/QualityAssurance";
 import AdminQualityAssurance from "./admin/pages/QualityAssurance";
 
-const SETTINGS_URL = "http://localhost/giu-api/settings/get.php";
+const SETTINGS_URL = "https://giuwebsite.infinityfreeapp.com/giu-api/settings/get.php";
 
 export default function App() {
   const location = useLocation();

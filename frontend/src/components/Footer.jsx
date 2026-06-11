@@ -12,7 +12,7 @@ import defaultLogo from "../assets/giu-logo.png";
 export default function Footer({ settings }) {
   const logo =
     settings?.logo
-      ? `http://localhost/giu-api/uploads/settings/${settings.logo}`
+      ? `https://giuwebsite.infinityfreeapp.com/giu-api/uploads/settings/${settings.logo}`
       : defaultLogo;
 
   const siteName =

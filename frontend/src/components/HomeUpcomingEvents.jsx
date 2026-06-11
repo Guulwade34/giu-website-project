@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { CalendarDays, MapPin, ArrowRight, Clock } from "lucide-react";
 import { motion } from "framer-motion";
 
-const API = "http://localhost/giu-api";
+const API = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 export default function HomeUpcomingEvents() {
   const [events, setEvents] = useState([]);

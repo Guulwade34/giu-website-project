@@ -18,7 +18,7 @@ import {
 
 import AdminLayout from "../layout/AdminLayout";
 
-const API = "http://localhost/giu-api";
+const API = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 const emptyForm = {
   full_name: "",

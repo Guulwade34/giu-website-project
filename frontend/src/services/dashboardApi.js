@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost/giu-api";
+const API = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 export const fetchDashboardStats = async () => {
   const res = await axios.get(`${API}/dashboard/stats.php`);

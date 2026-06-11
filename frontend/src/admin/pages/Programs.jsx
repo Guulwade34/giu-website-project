@@ -13,7 +13,7 @@ import {
 import api from "../../services/api";
 import AdminLayout from "../layout/AdminLayout";
 
-const API_URL = "http://localhost/giu-api";
+const API_URL = "https://giuwebsite.infinityfreeapp.com/giu-api";
 
 const emptyForm = {
   title_en: "",
